@@ -62,3 +62,10 @@ XOR codec exists for history decryption only.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Security
+
+Report vulnerabilities to **security@vant.chat** — see
+[SECURITY.md](SECURITY.md). Known limitations are published in the
+self-audit linked above; we disclose findings rather than claim
+perfection.
