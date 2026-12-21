@@ -1,0 +1,27 @@
+name: vant_crypto
+description: >-
+  Vant Chat cryptographic core: identity keys, double-ratchet envelopes,
+  sealed sender, group sender keys, call-signaling crypto, PQ hybrid KEM,
+  and per-file media encryption. Extracted verbatim from the shipping app
+  with only the peer-record store abstracted behind VantPeerStore.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cryptography: ^2.7.0
+  cipherlib: ^0.7.2
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.2.3
+  get: ^4.6.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
